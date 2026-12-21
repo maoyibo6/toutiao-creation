@@ -1,0 +1,30 @@
+{
+  "slot": "2026-12-21-v5",
+  "source_commit": "8907bda",
+  "gate": "PASS",
+  "checked_at": "2026-12-21T19:03:35+08:00",
+  "checked_by": [
+    "audit_muse_video.py",
+    "gemini_1img",
+    "codex_1img"
+  ],
+  "metrics": {
+    "duration_sec": 58.94,
+    "resolution": "1280x720",
+    "fps": 25.0,
+    "vcodec": "h264",
+    "acodec": "aac",
+    "sample_rate": 48000,
+    "f0_median_hz": 140.4,
+    "silence_count": 27,
+    "integrated_lufs": -17.4,
+    "max_volume_db": -3.9
+  },
+  "issues": [],
+  "tomorrow_tips": [
+    "F2 柱状图补齐深证成指(+1.03%)、创业板指(+1.15%)数值标签",
+    "F4/F5 电报卡增加差异化高亮，避免静止画面重复",
+    "统一来源字号，提升手机端可读性"
+  ],
+  "notes": "0-Token硬检全过，Gemini与Codex基于1张总图均判PASS（8格均已去掉AI示意，右下角安全区无遮挡），今晚主稿可放行。"
+}
