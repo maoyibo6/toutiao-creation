@@ -1,0 +1,30 @@
+{
+  "slot": "2026-12-22-1008",
+  "source_commit": "5a8d2cf",
+  "gate": "PASS",
+  "checked_at": "2026-12-22T09:54:41+08:00",
+  "checked_by": [
+    "audit_muse_video.py",
+    "gemini_1img",
+    "codex_1img"
+  ],
+  "metrics": {
+    "duration_sec": 58.54,
+    "resolution": "1280x720",
+    "fps": 25.0,
+    "vcodec": "h264",
+    "acodec": "aac",
+    "sample_rate": 48000,
+    "f0_median_hz": 133.3,
+    "silence_count": 22,
+    "integrated_lufs": -16.0,
+    "max_volume_db": -2.5
+  },
+  "issues": [],
+  "tomorrow_tips": [
+    "核电领涨柱状图可适当延长停留方便读数",
+    "确认 F6/F7 尾卡切换与音画顺序（拼图未拍到独立尾卡）",
+    "延续两张电报卡黄蓝差异化高亮"
+  ],
+  "notes": "已按 note-2026-12-22-cover-change.md 新口径（情绪大字报封面标题 + V5 解说铁律）完成审查：0-Token硬检全过，Gemini与Codex均判PASS（8格无AI示意、右下安全区无侵入、4柱均标值、核心数字与meta一致），可按10:08排期放行发布。"
+}
