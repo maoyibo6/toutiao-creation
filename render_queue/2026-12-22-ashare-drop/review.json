@@ -1,0 +1,36 @@
+{
+  "slot": "2026-12-22-ashare-drop",
+  "source_commit": "01d0cc6",
+  "gate": "NEED_FIX",
+  "checked_at": "2026-12-22T17:30:51+08:00",
+  "checked_by": [
+    "audit_muse_video.py",
+    "gemini_1img",
+    "codex_1img"
+  ],
+  "metrics": {
+    "duration_sec": 61.0,
+    "resolution": "1280x720",
+    "fps": 25.0,
+    "vcodec": "h264",
+    "acodec": "aac",
+    "sample_rate": 48000,
+    "f0_median_hz": 131.1,
+    "silence_count": 34,
+    "integrated_lufs": -15.9,
+    "max_volume_db": -1.5,
+    "bright_or_balanced_pct": 86.0,
+    "timelapse_pct": 4.7,
+    "hard_cut_pct": 75.0
+  },
+  "issues": [
+    "F3(18.3s) 浮层把第3行「创业板 -3.40%」当成小号脚注排布，与前两行不对齐（三大指数应等高对齐）",
+    "F2(9.8s) 背景为暗色英文行情矩阵屏(ANALYTICAL TOOLS，红跌绿涨)，易干扰字幕且与A股语境违和",
+    "F6(47.6s) 背景为偏暗欧式街道且左侧模糊，与A股板块解读贴题度偏弱"
+  ],
+  "tomorrow_tips": [
+    "封面动态陆家嘴日景底图已通过双审，后续可微调暗色蒙版右边缘避免紧贴东方明珠塔",
+    "Codex建议首选标题2突出指数与账户反差，结尾保留A/B站队并追加「今天你亏了几个点？」"
+  ],
+  "notes": "硬检与OpenMontage(亮景86%)均PASS；动态封面本身通过双审；Codex单图PASS，Gemini视觉质检检出F2/F3/F6三项待优化，如实标记NEED_FIX（未发布）"
+}
