@@ -1,0 +1,79 @@
+{
+  "episode_id": "2026-12-22-ashare-drop",
+  "title_candidates": [
+    "4400只绿了！放量回调还是洗盘？今天A股这笔账散户必须看清",
+    "大跌别慌着割肉！拆开盘面看这3个信号，明天反弹看这里",
+    "满屏绿油油，你今天回撤了多少？资金到底躲去哪了？"
+  ],
+  "cover": {
+    "photo": "assets/city_photos/2026-12-22/01_shanghai_dusk.jpg",
+    "line1": "A股突然大跌！",
+    "line2": "超4000只个股收绿",
+    "line3": "明天是割还是扛？"
+  },
+  "segments": [
+    {
+      "id": 1,
+      "role": "hook",
+      "vo_marked": "今天A股突然【大跌】，盘面一片绿，先别急着骂也别急着割，咱把【真实数据】摊开看一眼。"
+    },
+    {
+      "id": 2,
+      "role": "body",
+      "vo_marked": "截至收盘，三大指数集体走弱，两市超【四千只】个股下跌，成交额较前一日明显变化，短线情绪确实冷了下来。"
+    },
+    {
+      "id": 3,
+      "role": "body",
+      "vo_marked": "跌得最狠的是【科技与题材方向】，不少朋友手里的光模块、半导体跟着回撤，只有少数防御板块还在硬扛。"
+    },
+    {
+      "id": 4,
+      "role": "punchline",
+      "vo_marked": "这种急跌最容易把人洗出去，但记住一句话：判断是【洗盘还是破位】，关键不是今天跌多少，而是【成交量】和承接。"
+    },
+    {
+      "id": 5,
+      "role": "body",
+      "vo_marked": "如果明天放量反包强支撑，情绪还有修复窗口；要是继续缩量阴跌，控住仓位、少追高才是普通人的护身符。"
+    },
+    {
+      "id": 6,
+      "role": "ending",
+      "vo_marked": "今天你的账户扛住了吗？你觉得明天是【A 超跌反抽】，还是【B 继续磨底】？评论区直接打个【A 或 B】聊聊。"
+    }
+  ],
+  "overlays": [
+    {
+      "id": "ov_calc",
+      "segment_id": 2,
+      "kind": "mini_compare",
+      "row1_label": "上证 / 深成指",
+      "row1_val": "-X.XX% / -X.XX%",
+      "row2_label": "下跌家数",
+      "row2_val": "XXXX 家",
+      "note": "成交额 X.XX 万亿（请填真实数据）"
+    },
+    {
+      "id": "ov_quote",
+      "segment_id": 4,
+      "kind": "mini_quote",
+      "line1": "急跌后盯紧两个信号",
+      "line2": "“承接力度 + 成交量是否跟上”"
+    },
+    {
+      "id": "ov_plan",
+      "segment_id": 5,
+      "kind": "mini_banner",
+      "text": "放量反包看修复   |   缩量阴跌控仓位"
+    },
+    {
+      "id": "ov_vote",
+      "segment_id": 6,
+      "kind": "mini_vote",
+      "opt_a": "A  超跌反抽",
+      "opt_b": "B  继续磨底",
+      "cta": "评论区打 A 或 B，聊聊你今天的持仓"
+    }
+  ]
+}
