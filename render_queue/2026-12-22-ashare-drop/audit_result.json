@@ -5,8 +5,8 @@
   "contact_sheet": "/Users/maoyibo/.gemini/antigravity/scratch/toutiao-finance-mvp/episodes/2026-12-22-ashare-drop/audit_openmontage/contact_sheet.png",
   "encoding": {
     "ok": true,
-    "duration_sec": 59.52,
-    "size_bytes": 19880669,
+    "duration_sec": 60.84,
+    "size_bytes": 17027300,
     "width": 1280,
     "height": 720,
     "fps": 25.0,
@@ -19,21 +19,21 @@
   },
   "voice_f0": {
     "ok": true,
-    "voiced_frames": 937,
+    "voiced_frames": 944,
     "f0_median_hz": 129.0,
-    "pct_gt_165hz": 22.6,
-    "pct_lt_145hz": 66.7,
+    "pct_gt_165hz": 22.0,
+    "pct_lt_145hz": 67.2,
     "issues": []
   },
   "pauses": {
     "ok": true,
-    "silence_count": 23,
+    "silence_count": 35,
     "issues": []
   },
   "loudness": {
     "ok": true,
     "integrated_lufs": -15.9,
-    "mean_volume_db": -19.1,
+    "mean_volume_db": -19.2,
     "max_volume_db": -1.5,
     "issues": []
   },
