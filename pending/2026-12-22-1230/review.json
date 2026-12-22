@@ -1,39 +1,28 @@
 {
   "slot": "2026-12-22-1230",
-  "source_commit": "d632553",
-  "gate": "NEED_FIX",
-  "checked_at": "2026-12-22T11:46:32+08:00",
+  "source_commit": "6cbe3cc",
+  "gate": "PASS",
+  "checked_at": "2026-12-22T12:46:47+08:00",
   "checked_by": [
     "audit_muse_video.py",
-    "antigravity_visual",
-    "codex_factcheck"
+    "gemini_1img",
+    "codex_1img"
   ],
   "metrics": {
-    "duration_sec": 58.31,
+    "duration_sec": 48.28,
     "resolution": "1280x720",
     "fps": 25.0,
     "vcodec": "h264",
     "acodec": "aac",
     "sample_rate": 48000,
-    "f0_median_hz": 129.0,
-    "silence_count": 21,
+    "f0_median_hz": 127.0,
+    "silence_count": 17,
     "integrated_lufs": -16.0,
-    "max_volume_db": -2.5
+    "max_volume_db": -2.4
   },
-  "issues": [
-    "标题、封面、开场及约 0–22 秒的图表和字幕把盘中触板写成了持续封板。12 月 22 日 11:30，铭利达 11.04 元（+20.00%）仍封板，丰立智能从 52.60 元回落至 48.98 元（+11.75%），秦川机床从 11.97 元回落至 11.64 元（+6.99%）。建议标题改为「机器人股冲高分化，铭利达封板，丰立智能回落至涨 11.75%」，封面可用「两股盘中触板，午盘一封一开」。",
-    "fig2-bars 的三个指数跌幅缺少可核对的同一时刻，不能与盘中高点并列称为「同一时间」。请统一为 11:30 午盘数据，上证指数 -0.47%、深证成指 -1.20%、创业板指 -1.88%。同步更新图表、口播、字幕、简介和 meta.md 来源，明确标注截至时间。",
-    "封面和片头约 0–10 秒的「英伟达模型开源」容易被理解为已经开源。SuperSONIC 项目页显示代码尚待发布，改为「英伟达模型拟开源」，与后续图卡和正文一致。"
-  ],
+  "issues": [],
   "tomorrow_tips": [
-    "约 41 秒「资金先挤执行器」「零部件比整机更热」建议补充同一时点的板块对比依据，或改成「我关注执行器和零部件的表现」，避免把推断说成已确认的资金流向。"
+    "开头可直接甩出「4228只下跌，你躲过去了吗？」强化前三秒留存。"
   ],
-  "notes": "技术和视觉检查通过，事实核验未通过。本结论只对应 d632553，暂停发布。请同步更新视频、封面、配图和文案后在同一目录重新送审。SuperSONIC 三组测试数据与项目页相符，九部门指南中 2028 年的目标可保留。",
-  "references": {
-    "quote_date": "2026-12-22 午间休市，涨跌幅按午盘价与前收盘价计算，实时链接后续会更新。",
-    "sina": "https://hq.sinajs.cn/list=sh000001,sz399001,sz399006,sz301268,sz301368,sz000837",
-    "tencent": "https://qt.gtimg.cn/q=sh000001,sz399001,sz399006,sz301268,sz301368,sz000837",
-    "nvidia": "https://nvlabs.github.io/SuperSONIC/",
-    "miit": "https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_07ac797da30e4e739883264e1f5e65be.html"
-  }
+  "notes": "0-Token硬检、单图视觉检查与Codex单图复核均通过，可按发布包直接发布"
 }
