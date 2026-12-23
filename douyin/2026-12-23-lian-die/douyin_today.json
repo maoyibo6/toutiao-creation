@@ -1,0 +1,26 @@
+{
+  "status": "READY",
+  "platform": "douyin",
+  "episode": "2026-12-23-lian-die",
+  "account_name": "市场观察者",
+  "title": "昨天4400只下跌，今天4522只！一天比一天狠？",
+  "hashtags": [
+    "#A股",
+    "#散户",
+    "#股市复盘",
+    "#炒股日常",
+    "#市场观察者"
+  ],
+  "caption": "昨天4400只下跌，今天4522只！二六三跌停撬板拉红又踹回-8.77%，光模块连杀两天……连跌两天了，你现在是关软件装死，还是等反弹就走人？\n#A股 #散户 #股市复盘 #炒股日常 #市场观察者",
+  "pinned_comment": "评论区聊聊吧，咱散户自己抱团取个暖：A. 关软件装死等解套 / B. 等反弹就走人，报个字母！",
+  "ai_disclosure": true,
+  "duration_sec": 119.19,
+  "voice": "zh-CN-YunjianNeural",
+  "video_9x16": "latest/video_9x16.mp4",
+  "cover_9x16": "latest/cover_9x16.png",
+  "compliance_status": "PASS",
+  "video_url": "https://raw.githubusercontent.com/maoyibo6/toutiao-creation/main/douyin/2026-12-23-lian-die/video_9x16.mp4",
+  "cover_url": "https://raw.githubusercontent.com/maoyibo6/toutiao-creation/main/douyin/2026-12-23-lian-die/cover_9x16.png",
+  "manifest_url": "https://raw.githubusercontent.com/maoyibo6/toutiao-creation/main/douyin/2026-12-23-lian-die/douyin_today.json",
+  "target_account_hint": "尾号2429抖音新号"
+}
