@@ -1,0 +1,26 @@
+{
+  "slot": "2026-12-22-2012",
+  "source_commit": "5120c1c",
+  "gate": "PASS",
+  "checked_at": "2026-12-23T09:07:34+08:00",
+  "checked_by": [
+    "audit_muse_video.py",
+    "gemini_1img",
+    "codex_1img"
+  ],
+  "metrics": {
+    "duration_sec": 48.12,
+    "resolution": "1280x720",
+    "fps": 25.0,
+    "vcodec": "h264",
+    "acodec": "aac",
+    "sample_rate": 48000,
+    "f0_median_hz": 131.1,
+    "silence_count": 18,
+    "integrated_lufs": -15.8,
+    "max_volume_db": -2.2
+  },
+  "issues": [],
+  "tomorrow_tips": [],
+  "notes": "硬检与1图Codex视觉复核均通过（无AI示意角标、右下安全区无遮挡、无破框错字、画面贴合中文财经语境）"
+}
