@@ -1,0 +1,41 @@
+{
+  "gate": "PASS",
+  "video": "/Users/maoyibo/.gemini/antigravity/scratch/toutiao-finance-mvp/episodes/2026-12-23-live-drill/out/video_v6_openmontage.mp4",
+  "cover": "/Users/maoyibo/.gemini/antigravity/scratch/toutiao-finance-mvp/episodes/2026-12-23-live-drill/visuals/cover_v6_tiechui.png",
+  "contact_sheet": "/Users/maoyibo/.gemini/antigravity/scratch/toutiao-finance-mvp/episodes/2026-12-23-live-drill/audit_openmontage/contact_sheet.png",
+  "encoding": {
+    "ok": true,
+    "duration_sec": 46.56,
+    "size_bytes": 11609360,
+    "width": 1280,
+    "height": 720,
+    "fps": 25.0,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "acodec": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "issues": []
+  },
+  "voice_f0": {
+    "ok": true,
+    "voiced_frames": 754,
+    "f0_median_hz": 135.6,
+    "pct_gt_165hz": 25.7,
+    "pct_lt_145hz": 57.3,
+    "issues": []
+  },
+  "pauses": {
+    "ok": true,
+    "silence_count": 25,
+    "issues": []
+  },
+  "loudness": {
+    "ok": true,
+    "integrated_lufs": -16.1,
+    "mean_volume_db": -19.3,
+    "max_volume_db": -1.5,
+    "issues": []
+  },
+  "issues": []
+}

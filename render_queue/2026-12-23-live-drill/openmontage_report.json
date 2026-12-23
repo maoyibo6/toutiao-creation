@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "total_duration": 46.561,
+  "timelapse_sec": 4.25,
+  "timelapse_pct": 9.1,
+  "normal_or_slow_pct": 90.9,
+  "duration_std": 1.54,
+  "tiers": {
+    "min": 7,
+    "base": 5,
+    "hero": 1
+  },
+  "internal_cuts": 9,
+  "internal_dissolves": 3,
+  "hard_cut_pct": 75.0,
+  "tone_balance": {
+    "checked": true,
+    "bright_or_balanced_pct": 94.1,
+    "dark_pct": 5.9,
+    "max_dark_run": 1
+  },
+  "issues": []
+}
