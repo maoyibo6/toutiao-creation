@@ -1,0 +1,84 @@
+{
+  "episode_id": "2026-12-23-live-drill",
+  "publish": false,
+  "drill": true,
+  "topic": "20万存款演练",
+  "scene_queries": ["bank", "savings", "finance", "city", "office"],
+  "title_candidates": [
+    "20万存款放银行，一年利息到底有多少？这笔账一次算清",
+    "手里有20万别只看利率！存之前先看清这3件事",
+    "20万存款演练：利息、期限和流动性，到底怎么选？"
+  ],
+  "cover": {
+    "photo": "assets/city_photos/2026-12-23/01_bank_city.jpg",
+    "line1": "20万存款演练",
+    "line2": "一年利息有多少？",
+    "line3": "publish=false 不发布"
+  },
+  "segments": [
+    {
+      "id": 1,
+      "role": "hook",
+      "vo_marked": "手里有【20万元】存款，放银行一年到底能拿多少利息？今天只做一次【演练测算】，先把账算明白。"
+    },
+    {
+      "id": 2,
+      "role": "body",
+      "vo_marked": "假设年利率是【百分之一点五】，20万元乘以这个利率，一年利息就是【3000元】，平均每个月约【250元】。"
+    },
+    {
+      "id": 3,
+      "role": "body",
+      "vo_marked": "但利率只是第一步，还要看【存款期限】。期限越长，资金占用越久，提前支取的规则也要提前问清。"
+    },
+    {
+      "id": 4,
+      "role": "punchline",
+      "vo_marked": "真正要比较的，不只是谁多几百元利息，而是【安全性、流动性和期限】能不能匹配你的用钱计划。"
+    },
+    {
+      "id": 5,
+      "role": "body",
+      "vo_marked": "如果这笔钱近期可能要用，就别为了稍高一点的利率把自己锁死；如果长期不用，再比较不同期限的实际收益。"
+    },
+    {
+      "id": 6,
+      "role": "ending",
+      "vo_marked": "如果是你，20万元会选【A 灵活一点】，还是【B 期限长一点】？评论区打个【A或B】，说说你的理由。"
+    }
+  ],
+  "overlays": [
+    {
+      "id": "ov_calc",
+      "segment_id": 2,
+      "kind": "mini_compare",
+      "row1_label": "演练本金 / 假设年利率",
+      "row1_val": "20万元 / 1.5%",
+      "row2_label": "一年利息 / 月均",
+      "row2_val": "3000元 / 约250元",
+      "note": "仅为演练测算，实际利率以银行公布为准"
+    },
+    {
+      "id": "ov_quote",
+      "segment_id": 4,
+      "kind": "mini_quote",
+      "line1": "存款别只盯利率",
+      "line2": "安全性 + 流动性 + 期限一起看"
+    },
+    {
+      "id": "ov_plan",
+      "segment_id": 5,
+      "kind": "mini_banner",
+      "text": "近期要用钱重灵活 | 长期不用再比期限"
+    },
+    {
+      "id": "ov_vote",
+      "segment_id": 6,
+      "kind": "mini_vote",
+      "opt_a": "A  灵活一点",
+      "opt_b": "B  期限长一点",
+      "cta": "评论区打 A 或 B，聊聊你的选择"
+    }
+  ],
+  "note": "live drill only; publish=false; do not publish to Toutiao"
+}
