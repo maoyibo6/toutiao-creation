@@ -1,0 +1,32 @@
+{
+  "slot": "2026-12-23-live-drill",
+  "source_commit": "b8d03fc",
+  "gate": "NEED_FIX",
+  "checked_at": "2026-12-23T11:55:41+08:00",
+  "checked_by": [
+    "audit_muse_video.py",
+    "gemini_1img"
+  ],
+  "metrics": {
+    "duration_sec": 46.56,
+    "resolution": "1280x720",
+    "fps": 25.0,
+    "vcodec": "h264",
+    "acodec": "aac",
+    "sample_rate": 48000,
+    "f0_median_hz": 135.6,
+    "silence_count": 25,
+    "integrated_lufs": -16.1,
+    "max_volume_db": -1.5,
+    "bright_or_balanced_pct": 94.1,
+    "timelapse_pct": 9.1,
+    "hard_cut_pct": 75.0
+  },
+  "issues": [
+    "F3(14.0s) mini_compare浮层文字横向严重重叠：第1行「演练本金 / 假设年利率」撞上「20万元 / 1.5%」，第2行「一年利息 / 月均」撞上「3000元 / 约250元」；需缩短label或改为上下分行/加宽卡片"
+  ],
+  "tomorrow_tips": [
+    "封面动态陆家嘴背景可进一步减弱蒙版压暗以更明亮；F2/F7画面可替换为更直观的银行/理财实景"
+  ],
+  "notes": "全流程演练通过（纯本地硬检+Antigravity单图终审，无Codex）：硬检与OpenMontage(亮景94.1%)均PASS，无AI示意，右下安全区干净；单图终审成功捕获F3浮层文字重叠，如实标记NEED_FIX（演练包严禁发布）"
+}
