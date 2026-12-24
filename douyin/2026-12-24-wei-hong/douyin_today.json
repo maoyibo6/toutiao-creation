@@ -1,0 +1,27 @@
+{
+  "status": "READY",
+  "platform": "douyin",
+  "episode": "2026-12-24-wei-hong",
+  "account_name": "市场观察者",
+  "title": "大盘红了护盘也在买，为啥还是买不起来？缩量1.2万亿，510300放量却越买越低",
+  "hashtags": [
+    "#A股",
+    "#散户",
+    "#国家队",
+    "#沪深300ETF",
+    "#股市复盘",
+    "#市场观察者"
+  ],
+  "caption": "连跌两天后三大指数总算翻红了，可成交额缩到1.2万亿，沪指只涨0.14%。沪深300ETF平时成交三四十亿，18号飙到147亿，22号轰出195亿天量，今天也有83亿，价格却从4.078跌到4.006……大盘红了、护盘资金也在买，为啥就是买不起来？\n#A股 #散户 #国家队 #沪深300ETF #股市复盘 #市场观察者",
+  "pinned_comment": "实话实说，大盘翻红了你今天回血了吗？国家队这么托底，你觉得后面能稳住吗？A. 回了点零头，但心已凉 / B. 还是绿的，根本买不起来，评论区聊聊！",
+  "ai_disclosure": true,
+  "duration_sec": 169.38,
+  "voice": "zh-CN-YunjianNeural (1.1x)",
+  "video_9x16": "latest/video_9x16.mp4",
+  "cover_9x16": "latest/cover_9x16.png",
+  "compliance_status": "PASS",
+  "video_url": "https://raw.githubusercontent.com/maoyibo6/toutiao-creation/main/douyin/2026-12-24-wei-hong/video_9x16.mp4",
+  "cover_url": "https://raw.githubusercontent.com/maoyibo6/toutiao-creation/main/douyin/2026-12-24-wei-hong/cover_9x16.png",
+  "manifest_url": "https://raw.githubusercontent.com/maoyibo6/toutiao-creation/main/douyin/2026-12-24-wei-hong/douyin_today.json",
+  "target_account_hint": "尾号2429抖音新号"
+}
